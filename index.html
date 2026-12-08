@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="id"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Arabiyyah MTs – Belajar Bahasa Arab Seru</title>
+<meta name="description" content="Materi & game Bahasa Arab untuk MTs kelas 7, 8, 9: mufradat, qawaid, huruf hijaiyah, kuis dan permainan seru.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🌙</text></svg>">
+<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Fredoka:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0d1230;--bg2:#171e4a;--card:rgba(255,255,255,.07);--line:rgba(255,255,255,.14);--tx:#f3f4ff;--mu:#a9b0d9;--gold:#ffc83d;--mint:#3ee0a0;--coral:#ff6f61;--sky:#5cc8ff;--vio:#a58bff}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth}
+body{font-family:Fredoka,system-ui,sans-serif;color:var(--tx);background:radial-gradient(900px 500px at 85% -5%,#3a2a8c66,transparent),radial-gradient(700px 500px at -5% 30%,#0f7d8a55,transparent),var(--bg);min-height:100vh;line-height:1.5}
+.ar{font-family:Amiri,'Traditional Arabic',serif;direction:rtl;line-height:1.7}
+nav{position:sticky;top:0;z-index:20;display:flex;gap:6px;align-items:center;padding:10px 4vw;background:#0d1230cc;backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+nav b{font-size:1.15rem;margin-right:auto}
+nav a{color:var(--mu);text-decoration:none;padding:6px 12px;border-radius:99px;font-weight:500}
+nav a:hover{color:var(--tx);background:var(--card)}
+.xp{background:linear-gradient(90deg,var(--gold),#ff9d3d);color:#2a1b00;padding:6px 14px;border-radius:99px;font-weight:700;font-size:.9rem;white-space:nowrap}
+section{padding:56px 4vw;max-width:1180px;margin:auto}
+h2{font-size:clamp(1.6rem,4vw,2.3rem);margin-bottom:6px}
+.sub{color:var(--mu);margin-bottom:24px}
+.hero{display:grid;grid-template-columns:1.1fr .9fr;gap:30px;align-items:center;padding-top:50px}
+.hero h1{font-size:clamp(2.2rem,6vw,4rem);line-height:1.05;margin-bottom:14px}
+.hero p{color:var(--mu);font-size:1.1rem;max-width:46ch;margin-bottom:22px}
+.big{font-size:clamp(7rem,20vw,13rem);text-align:center;line-height:1;background:linear-gradient(160deg,var(--gold),var(--coral) 55%,var(--vio));-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 12px 40px #ffc83d44);animation:fl 5s ease-in-out infinite}
+@keyframes fl{50%{transform:translateY(-12px) rotate(-2deg)}}
+.btn{border:0;cursor:pointer;font:inherit;font-weight:600;padding:12px 24px;border-radius:16px;color:#1b1400;background:var(--gold);box-shadow:0 5px 0 #b98a00;transition:.1s;text-decoration:none;display:inline-block}
+.btn:active{transform:translateY(4px);box-shadow:0 1px 0 #b98a00}
+.btn.g{background:var(--card);color:var(--tx);box-shadow:0 5px 0 #0003;border:1px solid var(--line)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:14px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:18px;backdrop-filter:blur(8px)}
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:18px}
+.tab{border:1px solid var(--line);background:var(--card);color:var(--tx);font:inherit;padding:8px 16px;border-radius:99px;cursor:pointer}
+.tab.on{background:var(--sky);color:#00263a;border-color:var(--sky);font-weight:600}
+.w{display:flex;justify-content:space-between;align-items:center;gap:10px}
+.w .ar{font-size:2rem;color:var(--gold)}
+.w small{color:var(--mu);font-size:.95rem}
+.sp{border:0;background:var(--mint);width:38px;height:38px;border-radius:50%;cursor:pointer;font-size:1.1rem;flex:none}
+.letters{display:grid;grid-template-columns:repeat(auto-fill,minmax(86px,1fr));gap:10px}
+.L{cursor:pointer;text-align:center;padding:10px 4px;border-radius:18px;background:var(--card);border:1px solid var(--line);font:inherit;color:var(--tx)}
+.L:hover{border-color:var(--gold)}
+.L .ar{font-size:2.4rem;color:var(--gold);display:block}
+.L small{color:var(--mu)}
+.chip{display:inline-block;font-size:.75rem;padding:2px 10px;border-radius:99px;background:var(--vio);color:#1a0b50;font-weight:700;margin-bottom:8px}
+.gr h3{margin-bottom:6px}.gr p{color:var(--mu);font-size:.95rem}
+.gr .ex{margin-top:10px;padding:10px 12px;background:#0006;border-radius:14px;font-size:1.5rem;color:var(--mint)}
+.gr .ex small{display:block;font:400 .85rem Fredoka;color:var(--mu);direction:ltr}
+.games{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:16px}
+.gm{cursor:pointer;border:0;text-align:left;color:#fff;font:inherit;border-radius:26px;padding:22px;min-height:170px;position:relative;overflow:hidden;box-shadow:0 8px 0 #0004;transition:.15s}
+.gm:hover{transform:translateY(-5px) rotate(-.6deg)}
+.gm i{font-style:normal;font-size:3rem;display:block}
+.gm b{font-size:1.25rem;display:block;margin-top:6px}
+.gm span{font-size:.9rem;opacity:.9}
+.dlg{background:#0004;padding:14px;border-radius:16px;margin-bottom:10px}
+.dlg .ar{font-size:1.6rem}
+#stage{position:fixed;inset:0;z-index:50;background:#070a1fe8;backdrop-filter:blur(10px);display:none;padding:3vw;overflow:auto}
+#stage.on{display:block}
+.box{max-width:720px;margin:auto;background:linear-gradient(160deg,var(--bg2),var(--bg));border:1px solid var(--line);border-radius:30px;padding:24px}
+.top{display:flex;justify-content:space-between;align-items:center;margin-bottom:12px;gap:10px}
+.bar{height:10px;background:#fff2;border-radius:9px;overflow:hidden;margin-bottom:18px}
+.bar div{height:100%;background:linear-gradient(90deg,var(--mint),var(--sky));width:0;transition:.3s}
+.q{font-size:1.4rem;text-align:center;margin:10px 0 18px}
+.q.ar{font-size:2.6rem;color:var(--gold)}
+.opts{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.o{font:inherit;font-size:1.15rem;padding:16px 10px;border-radius:18px;border:2px solid var(--line);background:var(--card);color:var(--tx);cursor:pointer;transition:.12s}
+.o.ar{font-size:1.9rem}
+.o:hover:not(:disabled){border-color:var(--sky);transform:scale(1.03)}
+.o.ok{background:var(--mint);color:#00301d;border-color:var(--mint);animation:pop .3s}
+.o.no{background:var(--coral);color:#3a0600;border-color:var(--coral);animation:sk .3s}
+@keyframes pop{50%{transform:scale(1.1)}}@keyframes sk{25%{transform:translateX(-8px)}75%{transform:translateX(8px)}}
+.tm{height:6px;background:var(--coral);border-radius:9px;margin-bottom:12px;transform-origin:left}
+.mem{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}
+.c{aspect-ratio:1;perspective:600px;border:0;background:none;cursor:pointer;font:inherit}
+.c>div{position:absolute;inset:0;display:grid;place-items:center;border-radius:16px;backface-visibility:hidden;transition:.4s;font-size:1.3rem;padding:4px;text-align:center}
+.c{position:relative}
+.c .f{background:linear-gradient(135deg,var(--vio),var(--sky));font-size:2rem}
+.c .b{background:var(--card);border:2px solid var(--gold);transform:rotateY(180deg)}
+.c.up .f{transform:rotateY(180deg)}.c.up .b{transform:none}
+.c.done .b{background:var(--mint);color:#00301d;border-color:var(--mint)}
+.c .b.ar{font-size:1.8rem}
+.slot{min-height:70px;border:2px dashed var(--line);border-radius:18px;padding:10px;display:flex;flex-wrap:wrap;gap:8px;justify-content:center;direction:rtl;margin-bottom:14px;align-items:center}
+.tk{font:inherit;font-family:Amiri,serif;font-size:1.8rem;padding:4px 16px;border-radius:14px;border:0;background:var(--gold);color:#2a1b00;cursor:pointer;box-shadow:0 4px 0 #b98a00}
+.pool{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;direction:rtl;margin-bottom:16px}
+.res{text-align:center;padding:20px 0}
+.res h3{font-size:2rem}.res .st{font-size:3rem;margin:10px}
+.fb{text-align:center;min-height:30px;margin:8px 0;font-weight:600}
+@media(max-width:760px){.hero{grid-template-columns:1fr}nav a{display:none}nav a.k{display:inline}.big{font-size:8rem}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+:focus-visible{outline:3px solid var(--sky);outline-offset:2px}
+footer{text-align:center;color:var(--mu);padding:30px;border-top:1px solid var(--line)}
+</style></head><body>
+<nav><b>🌙 Arabiyyah MTs</b><a href="#materi" class="k">Materi</a><a href="#nahwu">Tata Bahasa</a><a href="#game" class="k">Game</a><span class="xp" id="xp"></span></nav>
+
+<section class="hero">
+ <div><h1>Belajar Bahasa Arab itu seru, bukan beban.</h1>
+ <p>Materi MTs kelas 7–9 yang ringkas, lengkap dengan suara, plus 7 game untuk melatih kosakata dan kalimat. Kumpulkan XP dan naikkan levelmu.</p>
+ <a class="btn" href="#game">Main sekarang</a> <a class="btn g" href="#materi">Lihat materi</a></div>
+ <div class="big ar" aria-hidden="true">عربي</div>
+</section>
+
+<section id="materi"><h2>Mufradat (Kosakata)</h2><p class="sub">Ketuk 🔊 untuk mendengar pengucapan.</p>
+<div class="tabs" id="tabs"></div><div class="grid" id="vocab"></div></section>
+
+<section><h2>Huruf Hijaiyah</h2><p class="sub">28 huruf. Ketuk untuk mendengar.</p><div class="letters" id="letters"></div></section>
+
+<section><h2>Hiwar (Percakapan)</h2><p class="sub">Contoh percakapan perkenalan.</p><div id="dlg" class="grid" style="grid-template-columns:repeat(auto-fit,minmax(300px,1fr))"></div></section>
+
+<section id="nahwu"><h2>Qawaid (Tata Bahasa)</h2><p class="sub">Ringkasan per kelas.</p><div class="tabs" id="gtabs"></div><div class="grid" id="gram" style="grid-template-columns:repeat(auto-fill,minmax(280px,1fr))"></div></section>
+
+<section id="game"><h2>Arena Game</h2><p class="sub">Setiap game memberi XP. Main semuanya!</p><div class="games" id="games"></div></section>
+<footer>Dibuat untuk siswa MTs 🌙 • Data tersimpan di perangkatmu</footer>
+
+<div id="stage"><div class="box"><div class="top"><b id="gt"></b><button class="btn g" onclick="closeG()">✕ Tutup</button></div><div class="bar"><div id="pb"></div></div><div id="body"></div></div></div>
+
+<script>
+const V={
+"Perkenalan":[["اِسْمِي","namaku"],["مَا اسْمُكَ؟","siapa namamu?"],["كَيْفَ حَالُكَ؟","apa kabarmu?"],["أَنَا بِخَيْرٍ","aku baik-baik saja"],["صَبَاحُ الْخَيْرِ","selamat pagi"],["مَسَاءُ الْخَيْرِ","selamat sore"],["شُكْرًا","terima kasih"],["مَعَ السَّلَامَةِ","sampai jumpa"]],
+"Sekolah":[["مَدْرَسَة","sekolah"],["فَصْل","kelas"],["مُدَرِّس","guru"],["طَالِب","siswa"],["كِتَاب","buku"],["قَلَم","pena"],["سَبُّورَة","papan tulis"],["مَكْتَبَة","perpustakaan"],["مَكْتَب","meja"],["كُرْسِيّ","kursi"]],
+"Keluarga":[["أَب","ayah"],["أُمّ","ibu"],["أَخ","saudara laki-laki"],["أُخْت","saudara perempuan"],["جَدّ","kakek"],["جَدَّة","nenek"],["عَمّ","paman"],["اِبْن","anak laki-laki"]],
+"Rumah":[["بَيْت","rumah"],["غُرْفَة","kamar"],["مَطْبَخ","dapur"],["حَمَّام","kamar mandi"],["حَدِيقَة","taman"],["نَافِذَة","jendela"],["بَاب","pintu"],["سَرِير","tempat tidur"]],
+"Makanan":[["خُبْز","roti"],["مَاء","air"],["حَلِيب","susu"],["أَرُزّ","nasi"],["لَحْم","daging"],["سَمَك","ikan"],["تُفَّاح","apel"],["مَوْز","pisang"]],
+"Profesi":[["طَبِيب","dokter"],["مُهَنْدِس","insinyur"],["شُرْطِيّ","polisi"],["تَاجِر","pedagang"],["فَلَّاح","petani"],["سَائِق","sopir"],["طَبَّاخ","koki"],["مُمَرِّضَة","perawat"]],
+"Angka":[["وَاحِد","1"],["اِثْنَان","2"],["ثَلَاثَة","3"],["أَرْبَعَة","4"],["خَمْسَة","5"],["سِتَّة","6"],["سَبْعَة","7"],["ثَمَانِيَة","8"],["تِسْعَة","9"],["عَشَرَة","10"]]};
+const ALL=Object.values(V).flat();
+const LET="ا alif|ب ba|ت ta|ث tsa|ج jim|ح ha|خ kho|د dal|ذ dzal|ر ra|ز zay|س sin|ش syin|ص shod|ض dhod|ط tho|ظ zho|ع ain|غ ghain|ف fa|ق qof|ك kaf|ل lam|م mim|ن nun|ه ha|و wawu|ي ya".split("|");
+const G={7:[["Isim, Fi'il, Harf","Tiga jenis kata: isim (kata benda), fi'il (kata kerja), harf (kata tugas).","كِتَابٌ – كَتَبَ – فِي","buku – menulis – di"],["Dhamir (kata ganti)","هُوَ dia (lk), هِيَ dia (pr), أَنْتَ kamu (lk), أَنْتِ kamu (pr), أَنَا aku, نَحْنُ kami, هُمْ mereka.","أَنَا طَالِبٌ","Aku seorang siswa"],["Mudzakkar & Mu'annats","Laki-laki vs perempuan. Mu'annats biasanya berakhiran ta marbuthah (ة).","طَالِبٌ ← طَالِبَةٌ","siswa → siswi"],["Isim Isyarah","هَذَا (ini, mudzakkar), هَذِهِ (ini, mu'annats), ذَلِكَ (itu).","هَذِهِ مَدْرَسَةٌ","Ini sebuah sekolah"]],
+8:[["Jumlah Ismiyyah","Kalimat nominal = mubtada' + khabar, keduanya marfu'.","الْوَلَدُ مُجْتَهِدٌ","Anak itu rajin"],["Fi'il Madhi & Mudhari'","Madhi = lampau, mudhari' = sedang/akan, diawali أ ن ي ت.","كَتَبَ – يَكْتُبُ","telah menulis – menulis"],["Fi'il Amr","Kata perintah, dibentuk dari mudhari' dengan menghilangkan huruf awal.","اُكْتُبْ","Tulislah!"],["Idhafah","Gabungan mudhaf + mudhaf ilaih. Mudhaf tanpa tanwin, mudhaf ilaih majrur.","كِتَابُ الطَّالِبِ","buku si siswa"]],
+9:[["Jamak","Salim mudzakkar (-ūna/-īna), salim mu'annats (-ātun), taksir (tak beraturan).","مُدَرِّسُونَ – مُدَرِّسَاتٌ – كُتُبٌ","guru-guru (lk) – guru-guru (pr) – buku-buku"],["Kana wa Akhawatuha","Kana me-rafa' mubtada' (isimnya) dan men-nashab khabar.","كَانَ الطَّقْسُ جَمِيلًا","Cuaca dulu indah"],["Inna wa Akhawatuha","Inna me-nashab mubtada' (isimnya) dan me-rafa' khabar.","إِنَّ اللهَ غَفُورٌ","Sungguh Allah Maha Pengampun"],["Na'at & Man'ut","Sifat mengikuti yang disifati: jenis, bilangan, i'rab, ma'rifah/nakirah.","طَالِبَةٌ مُجْتَهِدَةٌ","siswi yang rajin"]]};
+const D=[["اَلسَّلَامُ عَلَيْكُمْ","Wa'alaikumussalam"],["مَا اسْمُكَ؟","Siapa namamu?"],["اِسْمِي أَحْمَدُ. وَأَنْتَ؟","Namaku Ahmad. Dan kamu?"],["اِسْمِي فَاطِمَةُ. تَشَرَّفْنَا","Namaku Fatimah. Senang bertemu"]];
+const SENT=[[["أَنَا","طَالِبٌ","فِي","الْمَدْرَسَةِ"],"Aku siswa di sekolah"],[["ذَهَبَ","الْوَلَدُ","إِلَى","الْمَسْجِدِ"],"Anak itu pergi ke masjid"],[["الْمُدَرِّسُ","يَقْرَأُ","الْكِتَابَ"],"Guru membaca buku"],[["هَذِهِ","حَدِيقَةٌ","جَمِيلَةٌ"],"Ini taman yang indah"],[["أَبِي","يَعْمَلُ","فِي","الْمَكْتَبِ"],"Ayahku bekerja di kantor"],[["نَحْنُ","نُحِبُّ","اللُّغَةَ","الْعَرَبِيَّةَ"],"Kami cinta bahasa Arab"]];
+const FILL=[["الْبِنْتُ ___ (pintar, mu'annats)","مُجْتَهِدَةٌ","مُجْتَهِدٌ","مُجْتَهِدُونَ"],["___ كِتَابٌ (ini, mudzakkar)","هَذَا","هَذِهِ","أُولَئِكَ"],["أَنَا ___ الْقُرْآنَ (membaca)","أَقْرَأُ","قَرَأَ","اِقْرَأْ"],["___ الْمَاءَ يَا أَخِي (minumlah!)","اِشْرَبْ","يَشْرَبُ","شَرِبَ"],["كِتَابُ ___ (milik guru)","الْمُدَرِّسِ","الْمُدَرِّسُ","الْمُدَرِّسَ"],["هُمْ ___ (guru lk, jamak salim)","مُدَرِّسُونَ","مُدَرِّسَاتٌ","مُدَرِّسٌ"],["كَانَ الطَّقْسُ ___ (indah)","جَمِيلًا","جَمِيلٌ","جَمِيلِ"],["إِنَّ اللهَ ___ (Maha Pengampun)","غَفُورٌ","غَفُورًا","غَفُورِ"]];
+const $=s=>document.querySelector(s),S=a=>[...a].sort(()=>Math.random()-.5),isAr=t=>/[\u0600-\u06FF]/.test(t),strip=t=>t.replace(/[\u064B-\u0652\u0670]/g,"");
+function say(t){try{const u=new SpeechSynthesisUtterance(t);u.lang="ar-SA";u.rate=.8;speechSynthesis.cancel();speechSynthesis.speak(u)}catch(e){}}
+let xp=0;try{xp=+localStorage.getItem("axp")||0}catch(e){}
+function showXp(){$("#xp").textContent="⭐ Level "+(Math.floor(xp/150)+1)+" • "+xp+" XP"}
+function addXp(n){xp+=n;try{localStorage.setItem("axp",xp)}catch(e){}showXp()}showXp();
+// materi
+const tabs=$("#tabs");Object.keys(V).forEach((k,i)=>{const b=document.createElement("button");b.className="tab"+(i?"":" on");b.textContent=k;b.onclick=()=>{tabs.querySelectorAll(".tab").forEach(t=>t.classList.remove("on"));b.classList.add("on");vocab(k)};tabs.append(b)});
+function vocab(k){$("#vocab").innerHTML=V[k].map(([a,i])=>`<div class="card w"><div><div class="ar">${a}</div><small>${i}</small></div><button class="sp" aria-label="Dengar" onclick="say('${a}')">🔊</button></div>`).join("")}vocab("Sekolah");tabs.children[1].click();
+$("#letters").innerHTML=LET.map(l=>{const[a,n]=l.split(" ");return`<button class="L" onclick="say('${a}')"><span class="ar">${a}</span><small>${n}</small></button>`}).join("");
+$("#dlg").innerHTML=`<div class="card">`+D.map(([a,i])=>`<div class="dlg w"><div><div class="ar">${a}</div><small style="color:var(--mu)">${i}</small></div><button class="sp" onclick="say('${a}')">🔊</button></div>`).join("")+`</div>`;
+const gt=$("#gtabs");Object.keys(G).forEach((k,i)=>{const b=document.createElement("button");b.className="tab"+(i?"":" on");b.textContent="Kelas "+k;b.onclick=()=>{gt.querySelectorAll(".tab").forEach(t=>t.classList.remove("on"));b.classList.add("on");gram(k)};gt.append(b)});
+function gram(k){$("#gram").innerHTML=G[k].map(([t,d,e,m])=>`<div class="card gr"><span class="chip">Kelas ${k}</span><h3>${t}</h3><p>${d}</p><div class="ex ar">${e}<small>${m}</small></div></div>`).join("")}gram(7);
+// game engine
+const B=()=>$("#body"),prog=p=>$("#pb").style.width=p+"%";
+function openG(id){$("#stage").classList.add("on");document.body.style.overflow="hidden";const g=GM[id];$("#gt").textContent=g.i+" "+g.n;prog(0);g.run()}
+function closeG(){$("#stage").classList.remove("on");document.body.style.overflow="";clearTimeout(window.T);speechSynthesis&&speechSynthesis.cancel()}
+function done(sc,max){prog(100);const p=sc/max,st=p>.8?"⭐⭐⭐":p>.5?"⭐⭐":"⭐",g=Math.round(sc*10);addXp(g);B().innerHTML=`<div class="res"><div class="st">${st}</div><h3>${p>.8?"Luar biasa!":p>.5?"Bagus!":"Terus berlatih!"}</h3><p style="color:var(--mu);margin:8px 0 20px">Skor ${sc}/${max} • +${g} XP</p><button class="btn" onclick="openG('${cur}')">Main lagi</button> <button class="btn g" onclick="closeG()">Pilih game lain</button></div>`}
+let cur="";
+function rounds(n,make,sec){let i=0,sc=0;const go=()=>{if(i>=n)return done(sc,n);prog(i/n*100);const r=make(i);B().innerHTML=(sec?'<div class="tm" id="tm"></div>':"")+`<div class="q ${isAr(r.q)?"ar":""}">${r.q}</div><div class="opts">${r.o.map(o=>`<button class="o ${isAr(o)?"ar":""}">${o}</button>`).join("")}</div>`;if(r.say)say(r.say);let fin=false;const end=(ok,btn)=>{if(fin)return;fin=true;clearTimeout(window.T);if(ok)sc++;B().querySelectorAll(".o").forEach(b=>{b.disabled=true;if(b.textContent==r.a)b.classList.add("ok")});if(btn&&!ok)btn.classList.add("no");i++;window.T=setTimeout(go,900)};B().querySelectorAll(".o").forEach(b=>b.onclick=()=>end(b.textContent==r.a,b));if(sec){const t=$("#tm");t.style.transition=`transform ${sec}s linear`;requestAnimationFrame(()=>requestAnimationFrame(()=>t.style.transform="scaleX(0)"));window.T=setTimeout(()=>end(false),sec*1000)}};go()}
+function build(list,sep,n){let i=0,sc=0;const go=()=>{if(i>=n)return done(sc,n);prog(i/n*100);const[parts,clue]=list[i];let ans=[],pool=S(parts.map((x,k)=>({x,k})));const draw=()=>{B().innerHTML=`<div class="q">${clue}</div><div class="slot" id="sl">${ans.map(t=>`<button class="tk" data-k="${t.k}">${t.x}</button>`).join("")||'<span style="color:var(--mu);font:1rem Fredoka;direction:ltr">Ketuk potongan di bawah</span>'}</div><div class="pool">${pool.map(t=>`<button class="tk" data-k="${t.k}">${t.x}</button>`).join("")}</div><div class="fb" id="fb"></div><div style="text-align:center"><button class="btn" id="ck">Periksa</button></div>`;$("#sl").querySelectorAll(".tk").forEach(b=>b.onclick=()=>{const t=ans.find(a=>a.k==b.dataset.k);ans=ans.filter(a=>a!==t);pool.push(t);draw()});$(".pool").querySelectorAll(".tk").forEach(b=>b.onclick=()=>{const t=pool.find(a=>a.k==b.dataset.k);pool=pool.filter(a=>a!==t);ans.push(t);draw()});$("#ck").onclick=()=>{const ok=ans.map(t=>t.x).join(sep)==parts.join(sep);$("#fb").textContent=ok?"✅ Benar!":"❌ Jawaban: "+parts.join(sep);$("#fb").style.color=ok?"var(--mint)":"var(--coral)";$("#ck").disabled=true;if(ok)sc++;say(parts.join(" "));i++;window.T=setTimeout(go,1500)}};draw()};go()}
+const pickWrong=(p,n)=>S(ALL.filter(x=>x!==p)).slice(0,n);
+const GM={
+quiz:{i:"🧠",n:"Kuis Kosakata",d:"10 soal Arab ↔ Indonesia",c:"#7c5cff",run(){const q=S(ALL).slice(0,10);rounds(10,i=>{const p=q[i],d=Math.random()<.5,a=d?p[1]:p[0];return{q:d?p[0]:p[1],a,o:S([a,...pickWrong(p,3).map(x=>d?x[1]:x[0])])}})}},
+kilat:{i:"⚡",n:"Benar atau Salah Kilat",d:"Jawab dalam 5 detik!",c:"#ff6f61",run(){rounds(12,()=>{const p=ALL[Math.random()*ALL.length|0],t=Math.random()<.5,m=t?p[1]:pickWrong(p,1)[0][1];return{q:`<span class="ar" style="font-size:2.6rem;color:var(--gold)">${p[0]}</span><br>= ${m}`,a:t?"Benar ✅":"Salah ❌",o:["Benar ✅","Salah ❌"]}},5)}},
+dengar:{i:"🎧",n:"Dengar & Pilih",d:"Dengarkan, pilih artinya",c:"#18a0c4",run(){const q=S(ALL).slice(0,8);rounds(8,i=>{const p=q[i];return{q:'🔊 Dengarkan <br><button class="sp" style="width:60px;height:60px;font-size:1.6rem" onclick="say(\''+p[0]+'\')">▶</button>',say:p[0],a:p[1],o:S([p[1],...pickWrong(p,3).map(x=>x[1])])}})}},
+isi:{i:"✏️",n:"Isi Titik Tata Bahasa",d:"Lengkapi kalimat dengan benar",c:"#e8a317",run(){const q=S(FILL).slice(0,6);rounds(6,i=>{const[s,a,...w]=q[i];return{q:s,a,o:S([a,...w])}})}},
+susun:{i:"🧩",n:"Susun Kalimat",d:"Urutkan kata jadi kalimat",c:"#2fb87c",run(){build(S(SENT).slice(0,5),"  ",5)}},
+acak:{i:"🔤",n:"Tebak Huruf Acak",d:"Susun huruf jadi kata",c:"#d6489a",run(){const L=S(ALL.filter(x=>!/\s/.test(x[0])&&strip(x[0]).length>2&&strip(x[0]).length<7)).slice(0,6).map(x=>[[...strip(x[0])],"Arti: "+x[1]]);build(L,"",6)}},
+memori:{i:"🃏",n:"Kartu Memori",d:"Cocokkan Arab dengan artinya",c:"#5c6bff",run(){const p=S(ALL).slice(0,6),cs=S(p.flatMap((x,k)=>[{k,t:x[0]},{k,t:x[1]}]));let open=[],mv=0,ok=0,lock=false;B().innerHTML=`<div class="fb" id="mv">Langkah: 0</div><div class="mem">`+cs.map((c,j)=>`<button class="c" data-j="${j}"><div class="f">🌙</div><div class="b ${isAr(c.t)?"ar":""}">${c.t}</div></button>`).join("")+`</div>`;B().querySelectorAll(".c").forEach(b=>b.onclick=()=>{if(lock||b.classList.contains("up"))return;b.classList.add("up");open.push(b);if(isAr(cs[b.dataset.j].t))say(cs[b.dataset.j].t);if(open.length==2){mv++;$("#mv").textContent="Langkah: "+mv;const[x,y]=open;open=[];if(cs[x.dataset.j].k==cs[y.dataset.j].k){x.classList.add("done");y.classList.add("done");prog(++ok/6*100);if(ok==6)setTimeout(()=>done(Math.min(12,Math.max(3,18-mv)),12),700)}else{lock=true;setTimeout(()=>{x.classList.remove("up");y.classList.remove("up");lock=false},800)}}})}}
+};
+$("#games").innerHTML=Object.entries(GM).map(([k,g])=>`<button class="gm" style="background:linear-gradient(145deg,${g.c},${g.c}99)" onclick="cur='${k}';openG('${k}')"><i>${g.i}</i><b>${g.n}</b><span>${g.d}</span></button>`).join("");
+document.addEventListener("keydown",e=>e.key=="Escape"&&closeG());
+</script></body></html>
